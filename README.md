@@ -6,19 +6,8 @@ Aquest repositori recopila diversos **exemples, guies i instructius** per trebal
 ## 🧭 Índex
 
 1. [Guia d'inici](#1-guia-dinici)
-   - [Primers passos](<1. Guia d'inici/1. Primers passos.md>)
-   - [Espais de treball](<1. Guia d'inici/2. Espais de treball.md>)
-   - [Catàleg capa gold](<1. Guia d'inici/3. Cataleg capa gold.md>)
 2. [Integració per consultar dades](#2-integració-per-consultar-dades)
-   - [Data Agent MCP](<2. Integració per consultar dades/exemples/data_agent_mcp>)
-   - [Databricks](<2. Integració per consultar dades/exemples/databricks>)
-   - [GraphQL](<2. Integració per consultar dades/exemples/graphql>)
-   - [JDBC](<2. Integració per consultar dades/exemples/jdbc>)
-   - [ODBC](<2. Integració per consultar dades/exemples/odbc>)
-   - [Power BI](<2. Integració per consultar dades/exemples/powerbi>)
-   - [SQL Server](<2. Integració per consultar dades/exemples/sqlserver>)
 3. [Integració per pujar dades](#3-integració-per-pujar-dades)
-   - [Zona landing](<3. Integració per pujar dades/zona_landing>)
 
 ---
 ## 📂 Estructura del repositori
